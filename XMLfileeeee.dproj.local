@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.071,C:\Work\Delphi12\XMLfileeeee.dproj=C:\Work\Delphi12\Project1.dproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.281,=C:\Work\Delphi12\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.244,=C:\Work\Delphi12\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.216,C:\Work\Delphi12\XMLfile.dfm=C:\Work\Delphi12\Unit1.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.216,C:\Work\Delphi12\XMLfile.pas=C:\Work\Delphi12\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
